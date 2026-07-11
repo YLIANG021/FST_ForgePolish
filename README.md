@@ -22,13 +22,17 @@ Open the **3D Viewport**, press `N` to open the sidebar, then switch to the **Ed
 
 ## Polish with Face Sets
 
-Face Sets give ForgePolish stronger boundary control, allowing you to isolate panels and hard-surface islands without destructively splitting the mesh, resulting in cleaner polishing.
+Face Sets give ForgePolish stronger boundary control, allowing you to divide a messy hard-surface mesh into protected regions without destructively splitting it.
 
-1. **Create Face Sets from Edges**: In Edit Mode, select separator edges and click **Create Face Sets from Edges** to quickly divide regions using flood fill.
-2. **Inspect Face Sets (Optional)**: You can temporarily switch to Sculpt Mode to visually check whether the Face Sets were created correctly.
-3. **Polish Directly**: Return to Edit Mode and click **Polish**. The tool will automatically detect and protect Face Set boundaries while smoothing the surface and preserving clean mechanical structure.
+- ① **Select Separator Edges**: In Edit Mode, manually select the edges you want to use as separators, or use **Select Edges for Face Sets** for faster selection. Separator edges can be found by **Angle**, **Sharp Edges**, **UV Seams**, **Bevel Weight**, or **Material Boundaries**.
 
-<img width="800" height="500" alt="基本流程" src="https://github.com/user-attachments/assets/691cd016-7f04-495f-8e70-a876f05f65e3" />
+- ② **Create and Inspect Face Sets**: After selecting the edges, click **Create Face Sets from Edges** to divide the mesh into separate Face Set regions using flood fill. When needed, click **Show Face Sets** to temporarily switch to Sculpt Mode and inspect the result.
+
+- ③ **Polish the Model**: Click **Polish** to begin processing the model. The polishing target automatically follows the current selection: select faces, edges, or vertices to polish only that selection; leave nothing selected to polish the entire mesh. To polish the whole mesh, clear the edge selection after creating the Face Sets.
+
+<img width="700" height="400" alt="smooth" src="https://github.com/user-attachments/assets/26dec3fa-2a67-43f1-bc13-cf94ddade032" />
+
+
 
 ## Automatic Selection Detection
 
@@ -49,7 +53,7 @@ When the current Edit Mode selection is edges, **Polish** relaxes the selected e
 
 The tool also strictly respects masked vertices, locked endpoints, and corner protection.
 
-<img width="800" height="500" alt="抛光边线" src="https://github.com/user-attachments/assets/e5f73c7b-1e67-4fb8-9ea2-57e2a58c353b" />
+<img width="800" height="500" alt="smooth2" src="https://github.com/user-attachments/assets/f769dbe3-74cf-4593-b388-5eef8bc4f340" />
 
 ## Polish Brush
 
